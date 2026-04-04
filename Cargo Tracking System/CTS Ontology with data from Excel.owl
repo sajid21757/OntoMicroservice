@@ -1,0 +1,907 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.kamran.com/new2#"
+     xml:base="http://www.kamran.com/new2"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:newOntology="http://www.kamran.com/new2#"
+     xmlns:newOntology1="http://www.kamran.com/newOntology#">
+    <owl:Ontology rdf:about="http://www.kamran.com/new2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.kamran.com/new2#containsProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#containsProcess">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.kamran.com/new2#Microservice"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#containsStore -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#containsStore">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.kamran.com/new2#Microservice"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#hasSubProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#hasSubProcess">
+        <owl:inverseOf rdf:resource="http://www.kamran.com/newOntology#subProcessOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#isPartOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#isPartOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:range rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#isReadBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#isReadBy">
+        <owl:inverseOf rdf:resource="http://www.kamran.com/newOntology#readsFrom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#linkedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#linkedTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#providesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#providesData">
+        <rdfs:domain rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#providesInputTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#providesInputTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.kamran.com/new2#linkedTo"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/new2#takesDataFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/new2#takesDataFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.kamran.com/new2#linkedTo"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#readsFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/newOntology#readsFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#subProcessOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/newOntology#subProcessOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#writesTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.kamran.com/newOntology#writesTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.kamran.com/new2#DataFlowDiagram -->
+
+    <owl:Class rdf:about="http://www.kamran.com/new2#DataFlowDiagram">
+        <owl:disjointWith rdf:resource="http://www.kamran.com/new2#Microservice"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.kamran.com/new2#Microservice -->
+
+    <owl:Class rdf:about="http://www.kamran.com/new2#Microservice">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                        <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#Datastore -->
+
+    <owl:Class rdf:about="http://www.kamran.com/newOntology#Datastore">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#ExternalEntity -->
+
+    <owl:Class rdf:about="http://www.kamran.com/newOntology#ExternalEntity">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#linkedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.kamran.com/newOntology#Process -->
+
+    <owl:Class rdf:about="http://www.kamran.com/newOntology#Process">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/new2#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.kamran.com/new2#AddCarrierMovement -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#AddCarrierMovement">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#AddTheCarrierMovement"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CheckVoyage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#AddTheCarrierMovement -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#AddTheCarrierMovement">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#AddCarrierMovement"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#CarrierMovementTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#Admin -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#Admin">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#CreateTheLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#BookCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#BookCargo">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CreateNewCargo"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CreateRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetAllLocations"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CargoPlanner -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CargoPlanner">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#GetAllLocations"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#GetCargos"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#GetLocationForRouteSpecification"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#SelectLocation"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#CreateRouteSpecification"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#DeliveryMisrouted"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#GetRoutingStatus"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#Create/UpdateRoute"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CargoTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CargoTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CargoTracker -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CargoTracker">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#CheckInputData"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#Create/UpdateDeliveryInformation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CarrierMovementTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CarrierMovementTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#ChangeCargoDestination -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#ChangeCargoDestination">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#ChangeDestination"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#DeliveryMisrouted"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#SelectLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#ChangeDestination -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#ChangeDestination">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ChangeCargoDestination"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#RouteSpecificationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CheckCargoTrackingID -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CheckCargoTrackingID">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#CargoTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CheckInputData -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CheckInputData">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <providesData rdf:resource="http://www.kamran.com/new2#CreateHandlingEvent"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#HandleCargoEvent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CheckVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CheckVoyage">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#VoyageTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#AddCarrierMovement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateHandlingEvent -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateHandlingEvent">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#VoyageTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#HandleCargoEvent"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#HandlingEventTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateLocation">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CreateTheLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateNewCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateNewCargo">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#BookCargo"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#CargoTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateRouteSpecification">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#BookCargo"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#RouteSpecificationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateTheLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateTheLocation">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#CreateLocation"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#LocationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateTheVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateTheVoyage">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#CreateVoyage"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#VoyageTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CreateVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CreateVoyage">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CreateTheVoyage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#DeliveryMisrouted -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#DeliveryMisrouted">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ChangeCargoDestination"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#DeliveryTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#DeliveryTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#DeliveryTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#FindAlternativeRoute -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#FindAlternativeRoute">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#CarrierMovementTable"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#VoyageTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#RouteCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetAllLocations -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetAllLocations">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#LocationTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#BookCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetCargos -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetCargos">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#CargoTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetDeliveryStatus -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetDeliveryStatus">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <providesData rdf:resource="http://www.kamran.com/new2#IntegrateData"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#DeliveryTable"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#RouteSpecificationTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetHandlingEvents -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetHandlingEvents">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#HandlingEventTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetItinerary -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetItinerary">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#ItineraryTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetLocationForRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetLocationForRouteSpecification">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#LocationTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#RouteCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetRouteSpecification">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#RouteSpecificationTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetRouteSpecificationForCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetRouteSpecificationForCargo">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#RouteSpecificationTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetRoutingStatus -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetRoutingStatus">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#DeliveryTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#GetVoyageForHandlingEvents -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#GetVoyageForHandlingEvents">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#VoyageTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#HandleCargoEvent -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#HandleCargoEvent">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CheckInputData"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CreateHandlingEvent"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CheckEventMisdirected/HasArrived"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#Create/UpdateDeliveryInformation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#HandlingEventTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#HandlingEventTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#IntegrateData -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#IntegrateData">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#ItineraryTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#ItineraryTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#LegTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#LegTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#LocationTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#LocationTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#RouteCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#RouteCargo">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#FindAlternativeRoute"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetLocationForRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#Create/UpdateRoute"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#RouteSpecificationTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#RouteSpecificationTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#SelectLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#SelectLocation">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <providesData rdf:resource="http://www.kamran.com/new2#ChangeDestination"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#ChangeCargoDestination"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#User -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#User">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#CheckCargoTrackingID"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#IntegrateData"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#ViewCargos -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#ViewCargos">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetCargos"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetItinerary"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetRouteSpecificationForCargo"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetRoutingStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#ViewTracking -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#ViewTracking">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#CheckCargoTrackingID"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetDeliveryStatus"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetHandlingEvents"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#GetVoyageForHandlingEvents"/>
+        <hasSubProcess rdf:resource="http://www.kamran.com/new2#IntegrateData"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#VoyageManager -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#VoyageManager">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#CheckVoyage"/>
+        <providesInputTo rdf:resource="http://www.kamran.com/new2#CreateTheVoyage"/>
+        <takesDataFrom rdf:resource="http://www.kamran.com/new2#AddTheCarrierMovement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#VoyageTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#VoyageTable">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#CheckEventMisdirected/HasArrived -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#CheckEventMisdirected/HasArrived">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#DeliveryTable"/>
+        <newOntology1:readsFrom rdf:resource="http://www.kamran.com/new2#HandlingEventTable"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#HandleCargoEvent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#Create/UpdateDeliveryInformation -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#Create/UpdateDeliveryInformation">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#HandleCargoEvent"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#DeliveryTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.kamran.com/new2#Create/UpdateRoute -->
+
+    <owl:NamedIndividual rdf:about="http://www.kamran.com/new2#Create/UpdateRoute">
+        <rdf:type rdf:resource="http://www.kamran.com/newOntology#Process"/>
+        <newOntology1:subProcessOf rdf:resource="http://www.kamran.com/new2#RouteCargo"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#ItineraryTable"/>
+        <newOntology1:writesTo rdf:resource="http://www.kamran.com/new2#LegTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsProcess"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Process"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.kamran.com/new2#containsStore"/>
+                <owl:someValuesFrom rdf:resource="http://www.kamran.com/newOntology#Datastore"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

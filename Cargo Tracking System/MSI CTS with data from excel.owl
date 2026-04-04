@@ -1,0 +1,719 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.abbasi.com#"
+     xml:base="http://www.abbasi.com"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:www="http://www.abbasi.com#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.abbasi.com"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.abbasi.com#connectedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#connectedWith">
+        <rdfs:domain rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Microservice"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#containsProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#containsProcess">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Microservice"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#containsStore -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#containsStore">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Microservice"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#hasSubProcess -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#hasSubProcess">
+        <owl:inverseOf rdf:resource="http://www.abbasi.com#subProcessOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#isPartOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#isPartOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#DataFlowDiagram"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#isReadBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#isReadBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.abbasi.com#readsFrom"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#providesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#providesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Process"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#providesInputTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#providesInputTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#readsFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#readsFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Process"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#subProcessOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#subProcessOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Process"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.abbasi.com#writesTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.abbasi.com#writesTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.abbasi.com#Process"/>
+        <rdfs:range rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.abbasi.com#DataFlowDiagram -->
+
+    <owl:Class rdf:about="http://www.abbasi.com#DataFlowDiagram"/>
+    
+
+
+    <!-- http://www.abbasi.com#Datastore -->
+
+    <owl:Class rdf:about="http://www.abbasi.com#Datastore">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.abbasi.com#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.abbasi.com#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.abbasi.com#ExternalEntity -->
+
+    <owl:Class rdf:about="http://www.abbasi.com#ExternalEntity">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.abbasi.com#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.abbasi.com#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.abbasi.com#Microservice -->
+
+    <owl:Class rdf:about="http://www.abbasi.com#Microservice"/>
+    
+
+
+    <!-- http://www.abbasi.com#Process -->
+
+    <owl:Class rdf:about="http://www.abbasi.com#Process">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.abbasi.com#isPartOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.abbasi.com#DataFlowDiagram"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.abbasi.com#AddCarrierMovement -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#AddCarrierMovement">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#AddTheCarrierMovement"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CheckVoyage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#AddTheCarrierMovement -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#AddTheCarrierMovement">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#AddCarrierMovement"/>
+        <writesTo rdf:resource="http://www.abbasi.com#CarrierMovementTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#Admin -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#Admin">
+        <rdf:type rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#CreateTheLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#BookCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#BookCargo">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CreateNewCargo"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CreateRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetAllLocations"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CargoPlanner -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CargoPlanner">
+        <rdf:type rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#GetAllLocations"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#GetCargos"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#GetLocationForRouteSpecification"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#SelectLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CargoTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CargoTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CargoTracker -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CargoTracker">
+        <rdf:type rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#CheckInputData"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CarrierMovementTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CarrierMovementTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#ChangeCargoDestination -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#ChangeCargoDestination">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#ChangeDestination"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#DeliveryMisrouted"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#SelectLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#ChangeDestination -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#ChangeDestination">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ChangeCargoDestination"/>
+        <writesTo rdf:resource="http://www.abbasi.com#RouteSpecificationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CheckCargoTrackingID -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CheckCargoTrackingID">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#CargoTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CheckInputData -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CheckInputData">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#HandleCargoEvent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CheckVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CheckVoyage">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#VoyageTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#AddCarrierMovement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateHandlingEvent -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateHandlingEvent">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#VoyageTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#HandleCargoEvent"/>
+        <writesTo rdf:resource="http://www.abbasi.com#HandlingEventTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateLocation">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CreateTheLocation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateNewCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateNewCargo">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#BookCargo"/>
+        <writesTo rdf:resource="http://www.abbasi.com#CargoTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateRouteSpecification">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#BookCargo"/>
+        <writesTo rdf:resource="http://www.abbasi.com#RouteSpecificationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateTheLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateTheLocation">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#CreateLocation"/>
+        <writesTo rdf:resource="http://www.abbasi.com#LocationTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateTheVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateTheVoyage">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#CreateVoyage"/>
+        <writesTo rdf:resource="http://www.abbasi.com#VoyageTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CreateVoyage -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CreateVoyage">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CreateTheVoyage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#DeliveryMisrouted -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#DeliveryMisrouted">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ChangeCargoDestination"/>
+        <writesTo rdf:resource="http://www.abbasi.com#DeliveryTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#DeliveryTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#DeliveryTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#FindAlternativeRoute -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#FindAlternativeRoute">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#CarrierMovementTable"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#VoyageTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#RouteCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetAllLocations -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetAllLocations">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#LocationTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#BookCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetCargos -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetCargos">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#CargoTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetDeliveryStatus -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetDeliveryStatus">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <providesData rdf:resource="http://www.abbasi.com#IntegrateData"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#DeliveryTable"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#RouteSpecificationTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetHandlingEvents -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetHandlingEvents">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#HandlingEventTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetItinerary -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetItinerary">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#ItineraryTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetLocationForRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetLocationForRouteSpecification">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#LocationTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#RouteCargo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetRouteSpecification -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetRouteSpecification">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#RouteSpecificationTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetRouteSpecificationForCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetRouteSpecificationForCargo">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#RouteSpecificationTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetRoutingStatus -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetRoutingStatus">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#DeliveryTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewCargos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#GetVoyageForHandlingEvents -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#GetVoyageForHandlingEvents">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#VoyageTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#HandleCargoEvent -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#HandleCargoEvent">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CheckInputData"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CreateHandlingEvent"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CheckEventMisdirected/HasArrived"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#Create/UpdateDeliveryInformation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#HandlingEventTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#HandlingEventTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#IntegrateData -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#IntegrateData">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ViewTracking"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#ItineraryTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#ItineraryTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#LegTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#LegTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#LocationTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#LocationTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#RouteCargo -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#RouteCargo">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#FindAlternativeRoute"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetLocationForRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#Create/UpdateRoute"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#RouteSpecificationTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#RouteSpecificationTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#SelectLocation -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#SelectLocation">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#ChangeCargoDestination"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#User -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#User">
+        <rdf:type rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#CheckCargoTrackingID"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#ViewCargos -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#ViewCargos">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetCargos"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetItinerary"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetRouteSpecification"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetRouteSpecificationForCargo"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetRoutingStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#ViewTracking -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#ViewTracking">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#CheckCargoTrackingID"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetDeliveryStatus"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetHandlingEvents"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#GetVoyageForHandlingEvents"/>
+        <hasSubProcess rdf:resource="http://www.abbasi.com#IntegrateData"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#VoyageManager -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#VoyageManager">
+        <rdf:type rdf:resource="http://www.abbasi.com#ExternalEntity"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#CheckVoyage"/>
+        <providesInputTo rdf:resource="http://www.abbasi.com#CreateTheVoyage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#VoyageTable -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#VoyageTable">
+        <rdf:type rdf:resource="http://www.abbasi.com#Datastore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#CheckEventMisdirected/HasArrived -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#CheckEventMisdirected/HasArrived">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#DeliveryTable"/>
+        <readsFrom rdf:resource="http://www.abbasi.com#HandlingEventTable"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#HandleCargoEvent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#Create/UpdateDeliveryInformation -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#Create/UpdateDeliveryInformation">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#HandleCargoEvent"/>
+        <writesTo rdf:resource="http://www.abbasi.com#DeliveryTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.abbasi.com#Create/UpdateRoute -->
+
+    <owl:NamedIndividual rdf:about="http://www.abbasi.com#Create/UpdateRoute">
+        <rdf:type rdf:resource="http://www.abbasi.com#Process"/>
+        <subProcessOf rdf:resource="http://www.abbasi.com#RouteCargo"/>
+        <writesTo rdf:resource="http://www.abbasi.com#ItineraryTable"/>
+        <writesTo rdf:resource="http://www.abbasi.com#LegTable"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.abbasi.com#DataFlowDiagram"/>
+            <rdf:Description rdf:about="http://www.abbasi.com#Datastore"/>
+            <rdf:Description rdf:about="http://www.abbasi.com#ExternalEntity"/>
+            <rdf:Description rdf:about="http://www.abbasi.com#Microservice"/>
+            <rdf:Description rdf:about="http://www.abbasi.com#Process"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,1726 @@
+Date: 2021-06-22 11:10:42
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Get Handling Events"  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Get Voyage for Handling Events"  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Get Delivery Status"  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Get Route Specification for Cargo"  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Get Route Specification"  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Facts: hasSubProcess "Get Itinerary"  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Facts: hasSubProcess "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Create New Cargo"  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Facts: hasSubProcess "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Change Destination"  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Facts: hasSubProcess "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Facts: hasSubProcess "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Facts: hasSubProcess "Find Alternative Route"  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Facts: hasSubProcess "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Types: Process
+Individual: Create Location  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Facts: hasSubProcess "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Facts: hasSubProcess "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Facts: hasSubProcess "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Facts: hasSubProcess "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Facts: hasSubProcess "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Facts: hasSubProcess "Create Handling Event"  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Facts: hasSubProcess "Check Event Misdirected/Has Arrived"  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Facts: hasSubProcess "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: Process
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-06-22 11:11:03
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-06-22 11:12:36
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Cargo Table  # Generated from value "Cargo Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Route Specification Table  # Generated from value "Route Specification Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Itinerary Table  # Generated from value "Itinerary Table" located at cell 'Sheet1'!C13.
+   Types: Datastore
+Individual: Leg Table  # Generated from value "Leg Table" located at cell 'Sheet1'!C18.
+   Types: Datastore
+Individual: Location Table  # Generated from value "Location Table" located at cell 'Sheet1'!C19.
+   Types: Datastore
+Individual: Handling Event Table  # Generated from value "Handling Event Table" located at cell 'Sheet1'!C24.
+   Types: Datastore
+Individual: Delivery Table  # Generated from value "Delivery Table" located at cell 'Sheet1'!C25.
+   Types: Datastore
+Individual: Voyage Table  # Generated from value "Voyage Table" located at cell 'Sheet1'!C27.
+   Types: Datastore
+Individual: Carrier Movement Table  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!C28.
+   Types: Datastore
+
+===========================================================================================================
+Date: 2021-06-22 11:14:54
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.,
+         readsFrom "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!D11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+   Facts: readsFrom "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!D20.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+   Facts: readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D30.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-06-22 11:17:37
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+
+Individual: Admin   # Generated from value "Admin " located at cell 'Sheet1'!F3.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F9.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F13.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F18.
+   Types: ExternalEntity
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F19.
+   Types: ExternalEntity
+
+===========================================================================================================
+Date: 2021-06-22 11:34:56
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+# Facts: linkedTo @B*
+
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F2.
+   Facts: linkedTo "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: ExternalEntity
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F7.
+   Facts: linkedTo "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F8.
+   Facts: linkedTo "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F12.
+   Facts: linkedTo "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F13.
+   Facts: linkedTo "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F15.
+   Facts: linkedTo "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F16.
+   Facts: linkedTo "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F18.
+   Facts: linkedTo "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F19.
+   Facts: linkedTo "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F22.
+   Facts: linkedTo "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Types: ExternalEntity
+Individual: Admin  # Generated from value "Admin" located at cell 'Sheet1'!F24.
+   Facts: linkedTo "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F25.
+   Facts: linkedTo "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F26.
+   Facts: linkedTo "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F27.
+   Facts: linkedTo "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F28.
+   Facts: linkedTo "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F32.
+   Facts: linkedTo "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: ExternalEntity
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Get Handling Events"  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Get Voyage for Handling Events"  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Get Delivery Status"  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Get Route Specification for Cargo"  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Get Route Specification"  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Facts: hasSubProcess "Get Itinerary"  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Facts: hasSubProcess "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Create New Cargo"  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Facts: hasSubProcess "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Change Destination"  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Facts: hasSubProcess "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Facts: hasSubProcess "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Facts: hasSubProcess "Find Alternative Route"  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Facts: hasSubProcess "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Types: Process
+Individual: Create Location  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Facts: hasSubProcess "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Facts: hasSubProcess "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Facts: hasSubProcess "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Facts: hasSubProcess "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Facts: hasSubProcess "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Facts: hasSubProcess "Create Handling Event"  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Facts: hasSubProcess "Check Event Misdirected/Has Arrived"  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Facts: hasSubProcess "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: Process
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+# Facts: writesTo @E*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.,
+         readsFrom "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!D11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.,
+         writesTo "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!E14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+   Facts: readsFrom "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!D20.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Facts: writesTo "Leg Table"  # Generated from value "Leg Table" located at cell 'Sheet1'!E22.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.,
+         writesTo "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!E23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.,
+         writesTo "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!E24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.,
+         writesTo "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!E25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.,
+         writesTo "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!E27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D29.,
+         writesTo "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!E29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+   Facts: readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D30.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E32.
+   Types: Process
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Cargo Table  # Generated from value "Cargo Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Route Specification Table  # Generated from value "Route Specification Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Itinerary Table  # Generated from value "Itinerary Table" located at cell 'Sheet1'!C13.
+   Types: Datastore
+Individual: Leg Table  # Generated from value "Leg Table" located at cell 'Sheet1'!C18.
+   Types: Datastore
+Individual: Location Table  # Generated from value "Location Table" located at cell 'Sheet1'!C19.
+   Types: Datastore
+Individual: Handling Event Table  # Generated from value "Handling Event Table" located at cell 'Sheet1'!C24.
+   Types: Datastore
+Individual: Delivery Table  # Generated from value "Delivery Table" located at cell 'Sheet1'!C25.
+   Types: Datastore
+Individual: Voyage Table  # Generated from value "Voyage Table" located at cell 'Sheet1'!C27.
+   Types: Datastore
+Individual: Carrier Movement Table  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!C28.
+   Types: Datastore
+
+===========================================================================================================
+Date: 2021-06-22 11:49:43
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+# Facts: linkedTo @B*
+
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F2.
+   Facts: linkedTo "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: ExternalEntity
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F7.
+   Facts: linkedTo "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F8.
+   Facts: linkedTo "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F12.
+   Facts: linkedTo "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F13.
+   Facts: linkedTo "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F15.
+   Facts: linkedTo "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F16.
+   Facts: linkedTo "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F18.
+   Facts: linkedTo "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F19.
+   Facts: linkedTo "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F22.
+   Facts: linkedTo "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Types: ExternalEntity
+Individual: Admin  # Generated from value "Admin" located at cell 'Sheet1'!F24.
+   Facts: linkedTo "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F25.
+   Facts: linkedTo "Create the Voyage"  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F26.
+   Facts: linkedTo "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F27.
+   Facts: linkedTo "Add the Carrier Movement"  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F28.
+   Facts: linkedTo "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F32.
+   Facts: linkedTo "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: ExternalEntity
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+# Facts: writesTo @E*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.,
+         readsFrom "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!D11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.,
+         writesTo "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!E14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+   Facts: readsFrom "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!D20.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Facts: writesTo "Leg Table"  # Generated from value "Leg Table" located at cell 'Sheet1'!E22.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.,
+         writesTo "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!E23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.,
+         writesTo "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!E24.
+   Types: Process
+Individual: Create the Voyage  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.,
+         writesTo "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!E25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D26.
+   Types: Process
+Individual: Add the Carrier Movement  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.,
+         writesTo "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!E27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D29.,
+         writesTo "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!E29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+   Facts: readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D30.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E32.
+   Types: Process
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Cargo Table  # Generated from value "Cargo Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Route Specification Table  # Generated from value "Route Specification Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Itinerary Table  # Generated from value "Itinerary Table" located at cell 'Sheet1'!C13.
+   Types: Datastore
+Individual: Leg Table  # Generated from value "Leg Table" located at cell 'Sheet1'!C18.
+   Types: Datastore
+Individual: Location Table  # Generated from value "Location Table" located at cell 'Sheet1'!C19.
+   Types: Datastore
+Individual: Handling Event Table  # Generated from value "Handling Event Table" located at cell 'Sheet1'!C24.
+   Types: Datastore
+Individual: Delivery Table  # Generated from value "Delivery Table" located at cell 'Sheet1'!C25.
+   Types: Datastore
+Individual: Voyage Table  # Generated from value "Voyage Table" located at cell 'Sheet1'!C27.
+   Types: Datastore
+Individual: Carrier Movement Table  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!C28.
+   Types: Datastore
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Get Handling Events"  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Get Voyage for Handling Events"  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Get Delivery Status"  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Get Route Specification for Cargo"  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Get Route Specification"  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Facts: hasSubProcess "Get Itinerary"  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Facts: hasSubProcess "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Create New Cargo"  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Facts: hasSubProcess "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Change Destination"  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Facts: hasSubProcess "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Facts: hasSubProcess "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Facts: hasSubProcess "Find Alternative Route"  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Facts: hasSubProcess "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Types: Process
+Individual: Create Location  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Facts: hasSubProcess "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Facts: hasSubProcess "Create the Voyage"  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Facts: hasSubProcess "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Facts: hasSubProcess "Add the Carrier Movement"  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Facts: hasSubProcess "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Facts: hasSubProcess "Create Handling Event"  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Facts: hasSubProcess "Check Event Misdirected/Has Arrived"  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Facts: hasSubProcess "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-06-27 22:49:45
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/A.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\Lemonade System\LS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+# Facts: linkedTo @B*
+
+Individual: Customer  # Generated from value "Customer" located at cell 'Sheet1'!F2.
+   Facts: linkedTo "Record Order"  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Types: ExternalEntity
+Individual: Customer  # Generated from value "Customer" located at cell 'Sheet1'!F3.
+   Facts: linkedTo "Receive Payment"  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F4.
+   Facts: linkedTo "Produce Sales Forecast"  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F7.
+   Facts: linkedTo "Produce Product"  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F9.
+   Facts: linkedTo "Produce Purchase Order"  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F10.
+   Facts: linkedTo "Receive Items"  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F12.
+   Facts: linkedTo "Pay Vendor"  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F14.
+   Facts: linkedTo "Record Time Worked"  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F17.
+   Facts: linkedTo "Pay Employee"  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Types: ExternalEntity
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+# Facts: writesTo @E*
+
+Individual: Record Order  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A2.,
+         readsFrom "Customer Table"  # Generated from value "Customer Table" located at cell 'Sheet1'!D2.,
+         writesTo "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!E2.
+   Types: Process
+Individual: Receive Payment  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A3.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D3.,
+         writesTo "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!E3.
+   Types: Process
+Individual: Produce Sales Forecast  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A4.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Produce Sales Forecast  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Serve Product  # Generated from value "Serve Product" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A6.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D6.,
+         writesTo "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!E6.
+   Types: Process
+Individual: Produce Product  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A7.,
+         readsFrom "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!D7.,
+         writesTo "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!E7.
+   Types: Process
+Individual: Store Product  # Generated from value "Store Product" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A8.,
+         writesTo "Inventory Table"  # Generated from value "Inventory Table" located at cell 'Sheet1'!E8.
+   Types: Process
+Individual: Produce Purchase Order  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A9.,
+         readsFrom "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!D9.,
+         writesTo "Purchase Order Table"  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!E9.
+   Types: Process
+Individual: Receive Items  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A10.,
+         writesTo "Received Item Table"  # Generated from value "Received Item Table" located at cell 'Sheet1'!E10.
+   Types: Process
+Individual: Receive Items  # Generated from value "Receive Items" located at cell 'Sheet1'!B11.
+   Facts: readsFrom "Purchase Order Table"  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!D11.,
+         writesTo "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!E11.
+   Types: Process
+Individual: Pay Vendor  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A12.,
+         readsFrom "Vendor Table"  # Generated from value "Vendor Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Pay Vendor  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B13.
+   Facts: readsFrom "Received Item Table"  # Generated from value "Received Item Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Record Time Worked  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A14.,
+         readsFrom "Employee Table"  # Generated from value "Employee Table" located at cell 'Sheet1'!D14.,
+         writesTo "Time Cards Table"  # Generated from value "Time Cards Table" located at cell 'Sheet1'!E14.
+   Types: Process
+Individual: Calculate Payroll  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A15.,
+         readsFrom "Employee Table"  # Generated from value "Employee Table" located at cell 'Sheet1'!D15.,
+         writesTo "Payroll Table"  # Generated from value "Payroll Table" located at cell 'Sheet1'!E15.
+   Types: Process
+Individual: Calculate Payroll  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B16.
+   Facts: readsFrom "Time Cards Table"  # Generated from value "Time Cards Table" located at cell 'Sheet1'!D16.
+   Types: Process
+Individual: Pay Employee  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A17.,
+         readsFrom "Payroll Table"  # Generated from value "Payroll Table" located at cell 'Sheet1'!D17.,
+         writesTo "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!E17.
+   Types: Process
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Customer Table  # Generated from value "Customer Table" located at cell 'Sheet1'!C2.
+   Types: Datastore
+Individual: Order Table  # Generated from value "Order Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Payment Table  # Generated from value "Payment Table" located at cell 'Sheet1'!C4.
+   Types: Datastore
+Individual: Raw Material Table  # Generated from value "Raw Material Table" located at cell 'Sheet1'!C5.
+   Types: Datastore
+Individual: Purchase Order Table  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!C6.
+   Types: Datastore
+Individual: Vendor Table  # Generated from value "Vendor Table" located at cell 'Sheet1'!C7.
+   Types: Datastore
+Individual: Received Item Table  # Generated from value "Received Item Table" located at cell 'Sheet1'!C8.
+   Types: Datastore
+Individual: Employee Table  # Generated from value "Employee Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Time Cards Table  # Generated from value "Time Cards Table" located at cell 'Sheet1'!C10.
+   Types: Datastore
+Individual: Payroll Table  # Generated from value "Payroll Table" located at cell 'Sheet1'!C11.
+   Types: Datastore
+Individual: Inventory Table  # Generated from value "Inventory Table" located at cell 'Sheet1'!C12.
+   Types: Datastore
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Record Order"  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Receive Payment"  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Produce Sales Forecast"  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Serve Product"  # Generated from value "Serve Product" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Produce Product"  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Store Product"  # Generated from value "Store Product" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Produce Purchase Order"  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Receive Items"  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Pay Vendor"  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Record Time Worked"  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Calculate Payroll"  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Pay Employee"  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-06-30 12:39:18
+Ontology source: /C:/Users/Kamran%20Abbasi/Desktop/MSI.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\CTS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+# Facts: linkedTo @B*
+
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F2.
+   Facts: linkedTo "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: ExternalEntity
+Individual: User  # Generated from value "User" located at cell 'Sheet1'!F7.
+   Facts: linkedTo "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F8.
+   Facts: linkedTo "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F12.
+   Facts: linkedTo "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F13.
+   Facts: linkedTo "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F15.
+   Facts: linkedTo "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F16.
+   Facts: linkedTo "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F18.
+   Facts: linkedTo "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F19.
+   Facts: linkedTo "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: ExternalEntity
+Individual: Cargo Planner  # Generated from value "Cargo Planner" located at cell 'Sheet1'!F22.
+   Facts: linkedTo "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Types: ExternalEntity
+Individual: Admin  # Generated from value "Admin" located at cell 'Sheet1'!F24.
+   Facts: linkedTo "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F25.
+   Facts: linkedTo "Create the Voyage"  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F26.
+   Facts: linkedTo "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: ExternalEntity
+Individual: Voyage Manager  # Generated from value "Voyage Manager" located at cell 'Sheet1'!F27.
+   Facts: linkedTo "Add the Carrier Movement"  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F28.
+   Facts: linkedTo "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: ExternalEntity
+Individual: Cargo Tracker  # Generated from value "Cargo Tracker" located at cell 'Sheet1'!F32.
+   Facts: linkedTo "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: ExternalEntity
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+# Facts: writesTo @E*
+
+Individual: Check Cargo Tracking ID  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D2.
+   Types: Process
+Individual: Get Handling Events  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D3.
+   Types: Process
+Individual: Get Voyage for Handling Events  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Get Delivery Status  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D6.
+   Types: Process
+Individual: Integrate Data  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "View Tracking"  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Types: Process
+Individual: Get Cargos  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.,
+         readsFrom "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!D8.
+   Types: Process
+Individual: Get Route Specification for Cargo  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D9.
+   Types: Process
+Individual: Get Route Specification  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.,
+         readsFrom "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!D10.
+   Types: Process
+Individual: Get Itinerary  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.,
+         readsFrom "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!D11.
+   Types: Process
+Individual: Get Routing Status  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "View Cargos"  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.,
+         readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Get All Locations  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Create New Cargo  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.,
+         writesTo "Cargo Table"  # Generated from value "Cargo Table" located at cell 'Sheet1'!E14.
+   Types: Process
+Individual: Create Route Specification  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Book Cargo"  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E15.
+   Types: Process
+Individual: Select Location  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Types: Process
+Individual: Change Destination  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.,
+         writesTo "Route Specification Table"  # Generated from value "Route Specification Table" located at cell 'Sheet1'!E17.
+   Types: Process
+Individual: Delivery Misrouted  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Facts: subProcessOf "Change Cargo Destination"  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E18.
+   Types: Process
+Individual: Get Location for Route Specification  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.,
+         readsFrom "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!D19.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B20.
+   Facts: readsFrom "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!D20.
+   Types: Process
+Individual: Find Alternative Route  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D21.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B22.
+   Facts: writesTo "Leg Table"  # Generated from value "Leg Table" located at cell 'Sheet1'!E22.
+   Types: Process
+Individual: Create/Update Route  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Facts: subProcessOf "Route Cargo"  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.,
+         writesTo "Itinerary Table"  # Generated from value "Itinerary Table" located at cell 'Sheet1'!E23.
+   Types: Process
+Individual: Create the Location  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Facts: subProcessOf "Create Location"  # Generated from value "Create Location" located at cell 'Sheet1'!A24.,
+         writesTo "Location Table"  # Generated from value "Location Table" located at cell 'Sheet1'!E24.
+   Types: Process
+Individual: Create the Voyage  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Facts: subProcessOf "Create Voyage"  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.,
+         writesTo "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!E25.
+   Types: Process
+Individual: Check Voyage  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D26.
+   Types: Process
+Individual: Add the Carrier Movement  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Facts: subProcessOf "Add Carrier Movement"  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.,
+         writesTo "Carrier Movement Table"  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!E27.
+   Types: Process
+Individual: Check Input Data  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Types: Process
+Individual: Create Handling Event  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.,
+         readsFrom "Voyage Table"  # Generated from value "Voyage Table" located at cell 'Sheet1'!D29.,
+         writesTo "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!E29.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B30.
+   Facts: readsFrom "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!D30.
+   Types: Process
+Individual: Check Event Misdirected/Has Arrived  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.,
+         readsFrom "Handling Event Table"  # Generated from value "Handling Event Table" located at cell 'Sheet1'!D31.
+   Types: Process
+Individual: Create/Update Delivery Information  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Facts: subProcessOf "Handle Cargo Event"  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.,
+         writesTo "Delivery Table"  # Generated from value "Delivery Table" located at cell 'Sheet1'!E32.
+   Types: Process
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Cargo Table  # Generated from value "Cargo Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Route Specification Table  # Generated from value "Route Specification Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Itinerary Table  # Generated from value "Itinerary Table" located at cell 'Sheet1'!C13.
+   Types: Datastore
+Individual: Leg Table  # Generated from value "Leg Table" located at cell 'Sheet1'!C18.
+   Types: Datastore
+Individual: Location Table  # Generated from value "Location Table" located at cell 'Sheet1'!C19.
+   Types: Datastore
+Individual: Handling Event Table  # Generated from value "Handling Event Table" located at cell 'Sheet1'!C24.
+   Types: Datastore
+Individual: Delivery Table  # Generated from value "Delivery Table" located at cell 'Sheet1'!C25.
+   Types: Datastore
+Individual: Voyage Table  # Generated from value "Voyage Table" located at cell 'Sheet1'!C27.
+   Types: Datastore
+Individual: Carrier Movement Table  # Generated from value "Carrier Movement Table" located at cell 'Sheet1'!C28.
+   Types: Datastore
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Check Cargo Tracking ID"  # Generated from value "Check Cargo Tracking ID" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Get Handling Events"  # Generated from value "Get Handling Events" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Get Voyage for Handling Events"  # Generated from value "Get Voyage for Handling Events" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Get Delivery Status"  # Generated from value "Get Delivery Status" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: View Tracking  # Generated from value "View Tracking" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Integrate Data"  # Generated from value "Integrate Data" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Get Cargos"  # Generated from value "Get Cargos" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Get Route Specification for Cargo"  # Generated from value "Get Route Specification for Cargo" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Get Route Specification"  # Generated from value "Get Route Specification" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A11.
+   Facts: hasSubProcess "Get Itinerary"  # Generated from value "Get Itinerary" located at cell 'Sheet1'!B11.
+   Types: Process
+Individual: View Cargos  # Generated from value "View Cargos" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Get Routing Status"  # Generated from value "Get Routing Status" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A13.
+   Facts: hasSubProcess "Get All Locations"  # Generated from value "Get All Locations" located at cell 'Sheet1'!B13.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Create New Cargo"  # Generated from value "Create New Cargo" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Book Cargo  # Generated from value "Book Cargo" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Create Route Specification"  # Generated from value "Create Route Specification" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A16.
+   Facts: hasSubProcess "Select Location"  # Generated from value "Select Location" located at cell 'Sheet1'!B16.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Change Destination"  # Generated from value "Change Destination" located at cell 'Sheet1'!B17.
+   Types: Process
+Individual: Change Cargo Destination  # Generated from value "Change Cargo Destination" located at cell 'Sheet1'!A18.
+   Facts: hasSubProcess "Delivery Misrouted"  # Generated from value "Delivery Misrouted" located at cell 'Sheet1'!B18.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A19.
+   Facts: hasSubProcess "Get Location for Route Specification"  # Generated from value "Get Location for Route Specification" located at cell 'Sheet1'!B19.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A21.
+   Facts: hasSubProcess "Find Alternative Route"  # Generated from value "Find Alternative Route" located at cell 'Sheet1'!B21.
+   Types: Process
+Individual: Route Cargo  # Generated from value "Route Cargo" located at cell 'Sheet1'!A23.
+   Facts: hasSubProcess "Create/Update Route"  # Generated from value "Create/Update Route" located at cell 'Sheet1'!B23.
+   Types: Process
+Individual: Create Location  # Generated from value "Create Location" located at cell 'Sheet1'!A24.
+   Facts: hasSubProcess "Create the Location"  # Generated from value "Create the Location" located at cell 'Sheet1'!B24.
+   Types: Process
+Individual: Create Voyage  # Generated from value "Create Voyage" located at cell 'Sheet1'!A25.
+   Facts: hasSubProcess "Create the Voyage"  # Generated from value "Create the Voyage" located at cell 'Sheet1'!B25.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A26.
+   Facts: hasSubProcess "Check Voyage"  # Generated from value "Check Voyage" located at cell 'Sheet1'!B26.
+   Types: Process
+Individual: Add Carrier Movement  # Generated from value "Add Carrier Movement" located at cell 'Sheet1'!A27.
+   Facts: hasSubProcess "Add the Carrier Movement"  # Generated from value "Add the Carrier Movement" located at cell 'Sheet1'!B27.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A28.
+   Facts: hasSubProcess "Check Input Data"  # Generated from value "Check Input Data" located at cell 'Sheet1'!B28.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A29.
+   Facts: hasSubProcess "Create Handling Event"  # Generated from value "Create Handling Event" located at cell 'Sheet1'!B29.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A31.
+   Facts: hasSubProcess "Check Event Misdirected/Has Arrived"  # Generated from value "Check Event Misdirected/Has Arrived" located at cell 'Sheet1'!B31.
+   Types: Process
+Individual: Handle Cargo Event  # Generated from value "Handle Cargo Event" located at cell 'Sheet1'!A32.
+   Facts: hasSubProcess "Create/Update Delivery Information"  # Generated from value "Create/Update Delivery Information" located at cell 'Sheet1'!B32.
+   Types: Process
+
+===========================================================================================================
+Date: 2021-07-03 11:13:05
+Ontology source: /G:/MSI.owl
+Worksheet source: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\Lemonade System\LS Case Study.xlsx
+Transformation rules: C:\Users\Kamran Abbasi\Desktop\Thesis\Part Two\Final Implementation\CTS New\cts.json
+
+# Cell range: (Sheet1!F2:F+) Comment: ""
+# Individual: @F*
+# Types: ExternalEntity
+# Facts: linkedTo @B*
+
+Individual: Customer  # Generated from value "Customer" located at cell 'Sheet1'!F2.
+   Facts: linkedTo "Record Order"  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Types: ExternalEntity
+Individual: Customer  # Generated from value "Customer" located at cell 'Sheet1'!F3.
+   Facts: linkedTo "Receive Payment"  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F4.
+   Facts: linkedTo "Produce Sales Forecast"  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F7.
+   Facts: linkedTo "Produce Product"  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F9.
+   Facts: linkedTo "Produce Purchase Order"  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F10.
+   Facts: linkedTo "Receive Items"  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F12.
+   Facts: linkedTo "Pay Vendor"  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Types: ExternalEntity
+Individual: Employee  # Generated from value "Employee" located at cell 'Sheet1'!F14.
+   Facts: linkedTo "Record Time Worked"  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Types: ExternalEntity
+Individual: Vendor  # Generated from value "Vendor" located at cell 'Sheet1'!F17.
+   Facts: linkedTo "Pay Employee"  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Types: ExternalEntity
+
+# Cell range: (Sheet1!B2:B+) Comment: ""
+# Individual: @B*
+# Types: Process
+# Facts: subProcessOf @A*
+# Facts: readsFrom @D*
+# Facts: writesTo @E*
+
+Individual: Record Order  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A2.,
+         readsFrom "Customer Table"  # Generated from value "Customer Table" located at cell 'Sheet1'!D2.,
+         writesTo "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!E2.
+   Types: Process
+Individual: Receive Payment  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A3.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D3.,
+         writesTo "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!E3.
+   Types: Process
+Individual: Produce Sales Forecast  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Facts: subProcessOf "Sale"  # Generated from value "Sale" located at cell 'Sheet1'!A4.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D4.
+   Types: Process
+Individual: Produce Sales Forecast  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B5.
+   Facts: readsFrom "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!D5.
+   Types: Process
+Individual: Serve Product  # Generated from value "Serve Product" located at cell 'Sheet1'!B6.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A6.,
+         readsFrom "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!D6.,
+         writesTo "Order Table"  # Generated from value "Order Table" located at cell 'Sheet1'!E6.
+   Types: Process
+Individual: Produce Product  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A7.,
+         readsFrom "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!D7.,
+         writesTo "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!E7.
+   Types: Process
+Individual: Store Product  # Generated from value "Store Product" located at cell 'Sheet1'!B8.
+   Facts: subProcessOf "Production"  # Generated from value "Production" located at cell 'Sheet1'!A8.,
+         writesTo "Inventory Table"  # Generated from value "Inventory Table" located at cell 'Sheet1'!E8.
+   Types: Process
+Individual: Produce Purchase Order  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A9.,
+         readsFrom "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!D9.,
+         writesTo "Purchase Order Table"  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!E9.
+   Types: Process
+Individual: Receive Items  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A10.,
+         writesTo "Received Item Table"  # Generated from value "Received Item Table" located at cell 'Sheet1'!E10.
+   Types: Process
+Individual: Receive Items  # Generated from value "Receive Items" located at cell 'Sheet1'!B11.
+   Facts: readsFrom "Purchase Order Table"  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!D11.,
+         writesTo "Raw Material Table"  # Generated from value "Raw Material Table" located at cell 'Sheet1'!E11.
+   Types: Process
+Individual: Pay Vendor  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Facts: subProcessOf "Procurement"  # Generated from value "Procurement" located at cell 'Sheet1'!A12.,
+         readsFrom "Vendor Table"  # Generated from value "Vendor Table" located at cell 'Sheet1'!D12.
+   Types: Process
+Individual: Pay Vendor  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B13.
+   Facts: readsFrom "Received Item Table"  # Generated from value "Received Item Table" located at cell 'Sheet1'!D13.
+   Types: Process
+Individual: Record Time Worked  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A14.,
+         readsFrom "Employee Table"  # Generated from value "Employee Table" located at cell 'Sheet1'!D14.,
+         writesTo "Time Cards Table"  # Generated from value "Time Cards Table" located at cell 'Sheet1'!E14.
+   Types: Process
+Individual: Calculate Payroll  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B15.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A15.,
+         readsFrom "Employee Table"  # Generated from value "Employee Table" located at cell 'Sheet1'!D15.,
+         writesTo "Payroll Table"  # Generated from value "Payroll Table" located at cell 'Sheet1'!E15.
+   Types: Process
+Individual: Calculate Payroll  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B16.
+   Facts: readsFrom "Time Cards Table"  # Generated from value "Time Cards Table" located at cell 'Sheet1'!D16.
+   Types: Process
+Individual: Pay Employee  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Facts: subProcessOf "Payroll"  # Generated from value "Payroll" located at cell 'Sheet1'!A17.,
+         readsFrom "Payroll Table"  # Generated from value "Payroll Table" located at cell 'Sheet1'!D17.,
+         writesTo "Payment Table"  # Generated from value "Payment Table" located at cell 'Sheet1'!E17.
+   Types: Process
+
+# Cell range: (Sheet1!C2:C+) Comment: ""
+# Individual: @C*
+# Types: Datastore
+
+Individual: Customer Table  # Generated from value "Customer Table" located at cell 'Sheet1'!C2.
+   Types: Datastore
+Individual: Order Table  # Generated from value "Order Table" located at cell 'Sheet1'!C3.
+   Types: Datastore
+Individual: Payment Table  # Generated from value "Payment Table" located at cell 'Sheet1'!C4.
+   Types: Datastore
+Individual: Raw Material Table  # Generated from value "Raw Material Table" located at cell 'Sheet1'!C5.
+   Types: Datastore
+Individual: Purchase Order Table  # Generated from value "Purchase Order Table" located at cell 'Sheet1'!C6.
+   Types: Datastore
+Individual: Vendor Table  # Generated from value "Vendor Table" located at cell 'Sheet1'!C7.
+   Types: Datastore
+Individual: Received Item Table  # Generated from value "Received Item Table" located at cell 'Sheet1'!C8.
+   Types: Datastore
+Individual: Employee Table  # Generated from value "Employee Table" located at cell 'Sheet1'!C9.
+   Types: Datastore
+Individual: Time Cards Table  # Generated from value "Time Cards Table" located at cell 'Sheet1'!C10.
+   Types: Datastore
+Individual: Payroll Table  # Generated from value "Payroll Table" located at cell 'Sheet1'!C11.
+   Types: Datastore
+Individual: Inventory Table  # Generated from value "Inventory Table" located at cell 'Sheet1'!C12.
+   Types: Datastore
+
+# Cell range: (Sheet1!A2:A+) Comment: ""
+# Individual: @A*
+# Types: Process
+# Facts: hasSubProcess @B*
+
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A2.
+   Facts: hasSubProcess "Record Order"  # Generated from value "Record Order" located at cell 'Sheet1'!B2.
+   Types: Process
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A3.
+   Facts: hasSubProcess "Receive Payment"  # Generated from value "Receive Payment" located at cell 'Sheet1'!B3.
+   Types: Process
+Individual: Sale  # Generated from value "Sale" located at cell 'Sheet1'!A4.
+   Facts: hasSubProcess "Produce Sales Forecast"  # Generated from value "Produce Sales Forecast" located at cell 'Sheet1'!B4.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A6.
+   Facts: hasSubProcess "Serve Product"  # Generated from value "Serve Product" located at cell 'Sheet1'!B6.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A7.
+   Facts: hasSubProcess "Produce Product"  # Generated from value "Produce Product" located at cell 'Sheet1'!B7.
+   Types: Process
+Individual: Production  # Generated from value "Production" located at cell 'Sheet1'!A8.
+   Facts: hasSubProcess "Store Product"  # Generated from value "Store Product" located at cell 'Sheet1'!B8.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A9.
+   Facts: hasSubProcess "Produce Purchase Order"  # Generated from value "Produce Purchase Order" located at cell 'Sheet1'!B9.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A10.
+   Facts: hasSubProcess "Receive Items"  # Generated from value "Receive Items" located at cell 'Sheet1'!B10.
+   Types: Process
+Individual: Procurement  # Generated from value "Procurement" located at cell 'Sheet1'!A12.
+   Facts: hasSubProcess "Pay Vendor"  # Generated from value "Pay Vendor" located at cell 'Sheet1'!B12.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A14.
+   Facts: hasSubProcess "Record Time Worked"  # Generated from value "Record Time Worked" located at cell 'Sheet1'!B14.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A15.
+   Facts: hasSubProcess "Calculate Payroll"  # Generated from value "Calculate Payroll" located at cell 'Sheet1'!B15.
+   Types: Process
+Individual: Payroll  # Generated from value "Payroll" located at cell 'Sheet1'!A17.
+   Facts: hasSubProcess "Pay Employee"  # Generated from value "Pay Employee" located at cell 'Sheet1'!B17.
+   Types: Process
+
+===========================================================================================================
