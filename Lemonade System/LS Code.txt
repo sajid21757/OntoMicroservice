@@ -1,0 +1,323 @@
+
+import java.io.FileWriter;
+import java.io.IOException;
+import java.util.*;
+
+import org.apache.jena.ontology.*;
+import org.apache.jena.query.Query;
+import org.apache.jena.query.QueryExecution;
+import org.apache.jena.query.QueryExecutionFactory;
+import org.apache.jena.query.QueryFactory;
+import org.apache.jena.query.QuerySolution;
+import org.apache.jena.query.ResultSet;
+import org.apache.jena.rdf.model.ModelFactory;
+import org.apache.jena.rdf.model.Resource;
+
+public class Main {
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub
+        ArrayList<List<String>> Relations = new ArrayList<List<String>>();
+
+        // Loading the Ontology.
+        OntModel model = ModelFactory.createOntologyModel(OntModelSpec.OWL_DL_MEM);
+        model.read("C:\\Users\\Kamran Abbasi\\Desktop\\Thesis\\Part Two\\Final Implementation\\Lemonade System\\LS with data from Excel.owl");
+        HashMap<String, List<String>> serviceToProcessRelationship = new HashMap<>();
+
+        // FOR RELATIONS
+        String queryString = "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n" +
+                "PREFIX : <http://www.kamran.com/new2#>\n" +
+                "PREFIX aa: <http://www.kamran.com/newOntology#>\n" +
+                "SELECT ?Process ?Store\n" +
+                "where {\n" +
+                "    ?Process aa:subProcessOf ?o.\n" +
+                "    minus\n" +
+                "    {?Process :hasSubprocess ?another}.\n" +
+                "    ?Process aa:readsFrom | aa:writesTo ?Store\n" +
+                "}";
+
+        String sol = "";
+        Query query = QueryFactory.create(queryString);
+        QueryExecution qexec = QueryExecutionFactory.create(query, model);
+        try {
+            ResultSet results = qexec.execSelect();
+            while (results.hasNext()) {
+                QuerySolution soln = results.nextSolution();
+                String a = soln.toString();
+                sol = a + "\n" + sol;
+                Resource uriP = soln.getResource("Process");
+                // process
+                String uriProcess = uriP.toString();
+                Resource uriS = soln.getResource("Store");
+                // store
+                String uriStore = uriS.toString();
+
+                Relations.add(Arrays.asList(uriProcess, uriStore));
+
+                if (serviceToProcessRelationship.containsKey(uriStore)) {
+                    List<String> results2 = serviceToProcessRelationship.get(uriStore);
+
+                    List<String> process=new ArrayList();
+
+                    process.addAll(results2);
+                    process.add(uriProcess);
+
+                    serviceToProcessRelationship.put(uriStore, process);
+
+                } else {
+                    serviceToProcessRelationship.put(uriStore, List.of(uriProcess));
+                }
+            }
+        } finally {
+            qexec.close();
+        }
+
+        ArrayList<List<String>> RelationsEntityToProcess = new ArrayList<List<String>>();
+        HashMap<String, List<String>> entityToProcessRelationship = new HashMap<>();
+        String queryStringExternalEntity = "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>"
+                + "PREFIX : <http://www.kamran.com/new2#>" + "PREFIX aa: <http://www.kamran.com/newOntology#>"
+                + "SELECT *" + "where {" + "?Entity :linkedTo ?Process" + "}";
+
+        Query query2 = QueryFactory.create(queryStringExternalEntity);
+        QueryExecution qexec2 = QueryExecutionFactory.create(query2, model);
+        try {
+            ResultSet resultsQuery2 = qexec2.execSelect();
+            while (resultsQuery2.hasNext()) {
+                QuerySolution soln = resultsQuery2.nextSolution();
+                Resource uriE = soln.getResource("Entity");
+                // process
+                String uriEntity = uriE.toString();
+                Resource uriP = soln.getResource("Process");
+                // store
+                String uriProcess = uriP.toString();
+
+                if (entityToProcessRelationship.containsKey(uriEntity)) {
+                    List<String> results2 = entityToProcessRelationship.get(uriEntity);
+
+                    List<String> entity=new ArrayList();
+
+                    entity.addAll(results2);
+                    entity.add(uriProcess);
+
+                    entityToProcessRelationship.put(uriEntity, entity);
+
+                } else {
+                    entityToProcessRelationship.put(uriEntity, List.of(uriProcess));
+                }
+            }
+        } finally {
+            qexec2.close();
+        }
+
+        //To print
+        List<String> alreadyProcessSotre = new ArrayList<>();
+        List<MicroService> microServiceList = new ArrayList<>();
+
+        serviceToProcessRelationship.forEach((k, v) -> {
+            if (!alreadyProcessSotre.contains(k)) {
+                //services list against a process
+                List servicesList = new ArrayList<String>();
+                v.forEach(process -> {
+                    servicesList.addAll(getServicesAaginstProcess(serviceToProcessRelationship, process));
+                });
+
+                List<String> processList2 = new ArrayList();
+                servicesList.forEach(service -> {
+                    processList2.addAll(serviceToProcessRelationship.get(service));
+                });
+
+                processList2.forEach(process->{
+                    servicesList.addAll(getServicesAaginstProcess(serviceToProcessRelationship,process));
+                });
+
+                servicesList.forEach(service -> {
+                    processList2.addAll(serviceToProcessRelationship.get(service));
+                });
+
+                Set<String> uniqueProcessList = new HashSet<String>(processList2);
+                Set<String> uniqueStoreList = new HashSet<String>(servicesList);
+
+                alreadyProcessSotre.addAll(uniqueStoreList.stream().toList());
+
+                List process=uniqueProcessList.stream().toList();
+                List stores=uniqueStoreList.stream().toList();
+
+                boolean isItemFooud = false;
+
+                for (int i = 0; i < microServiceList.size(); i++) {
+                    boolean doesContainAnyStores = microServiceList.get(i).getStoreDataList().stream().anyMatch(element -> stores.contains(element));
+                    boolean doesContainAnyProcess = microServiceList.get(i).getProcessList().stream().anyMatch(element -> process.contains(element));
+
+                    if (doesContainAnyStores || doesContainAnyProcess) {
+
+                        MicroService microService = (microServiceList.get(i));
+
+                        HashSet concatedStoreList = new HashSet<String>();
+                        HashSet concatedProcessList = new HashSet<Process>();
+
+                        concatedStoreList.addAll(microService.getStoreDataList());
+                        concatedStoreList.addAll(stores);
+
+                        concatedProcessList.addAll(microService.getProcessList());
+                        concatedProcessList.addAll(process);
+
+                        microServiceList.get(i).setProcessList(concatedProcessList.stream().toList());
+                        microServiceList.get(i).setStoreDataList(concatedStoreList.stream().toList());
+
+                        isItemFooud = true;
+                        break;
+                    }
+                }
+                if (!isItemFooud)
+                    microServiceList.add(new MicroService(uniqueProcessList.stream().toList(), uniqueStoreList.stream().toList()));
+            }
+        });
+
+        OntModel model2 = ModelFactory.createOntologyModel(OntModelSpec.OWL_DL_MEM);
+        model2.read("C:\\Users\\Kamran Abbasi\\Desktop\\Thesis\\Part Two\\Final Implementation\\Lemonade System\\LS with data from Excel.owl");
+
+        for(int i=0;i<microServiceList.size();i++)
+        {
+            MicroService m1= microServiceList.get(i);
+            entityToProcessRelationship.forEach((k,v)->{
+                if(m1.processList.stream().anyMatch(item->v.contains(item))){
+                    List<String> myEntities = m1.entityList;
+                    myEntities.add(k);
+                    m1.entityList = myEntities;
+                }
+             });
+        }
+
+        //To do
+        List<String> releatedProcessList=new ArrayList<>();
+        serviceToProcessRelationship.forEach((k,v)->{
+            releatedProcessList.addAll(v);
+        });
+
+        entityToProcessRelationship.forEach((k,v)->{
+            List<String> processList= new ArrayList<>();
+
+            for(int i=0;i<v.size();i++){
+                if(!releatedProcessList.contains(v.get(i))){
+                    processList.add(v.get(i));
+                }
+            }
+            if (!processList.isEmpty()) {
+                List<String> storeDataList = new ArrayList<>();
+                List<String> entityList = new ArrayList<>();
+                entityList.add(k);
+                MicroService microService = new MicroService(processList, storeDataList);
+                microService.entityList = entityList;
+                microServiceList.add(microService);
+            }
+        });
+
+        for(int i=0;i<microServiceList.size();i++)
+        {
+            MicroService m1= microServiceList.get(i);
+            m1.printRelationShip(i+1);
+            m1.writeToFile(i+1, model2);
+        }
+    }
+
+    public static List<String> getServicesAaginstProcess(HashMap<String, List<String>> serviceToProcessRelationShip, String process) {
+        List servicesList = new ArrayList<String>();
+        serviceToProcessRelationShip.forEach((k, v) -> {
+            if (v.contains(process)) {
+                servicesList.add(k);
+            }
+        });
+        return servicesList;
+    }
+
+    public static List getProcessList(HashMap<String, List<String>> serviceToProcessRelationShip) {
+        List processList = new ArrayList<String>();
+        serviceToProcessRelationShip.forEach((k, v) -> {
+            processList.addAll(v);
+        });
+        Set<String> uniqueGas = new HashSet<String>(processList);
+        return uniqueGas.stream().toList();
+    }
+}
+
+class MicroService {
+    List<String> processList;
+    List<String> storeDataList;
+    List<String> entityList=new ArrayList<>();
+
+    MicroService(List<String> processList, List<String> storeDataList) {
+        this.processList = processList;
+        this.storeDataList = storeDataList;
+    }
+
+    public void writeToFile(int a, OntModel model)  {
+        OntClass microservice = model.getOntClass("http://www.kamran.com/new2#Microservice");
+        Individual instance = microservice.createIndividual("http://www.kamran.com/new2#Microservice"+a);
+
+        for (int p=0;p<storeDataList.size();p++) {
+            ObjectProperty predicateStore = model.getObjectProperty("http://www.kamran.com/new2#containsStore");
+            model.add(instance,predicateStore,storeDataList.get(p));
+        }
+        for (int p=0; p<processList.size();p++) {
+            ObjectProperty predicateProcess = model.getObjectProperty("http://www.kamran.com/new2#containsProcess");
+            model.add(instance,predicateProcess,processList.get(p));
+        }
+        OntModel m = model ;
+        FileWriter out = null;
+        try {
+            out = new FileWriter( "mymodel.rdf" );
+            m.write( out, "RDF/XML-ABBREV" );
+        }
+        catch (
+                Exception e
+        ){
+            e.printStackTrace();
+        }
+        finally {
+            if (out != null) {
+                try {out.close();} catch (IOException ignore) {}
+            }
+        }
+        System.out.println("");
+    }
+
+    public void printRelationShip(int a) {
+
+        //To print on console
+        System.out.println("");
+        System.out.println("");
+        System.out.println("MicroService " +a+ ":");
+        System.out.println("\tStoreData:");
+        for (String storeData : storeDataList) {
+            System.out.print("\t" + storeData + ", ");
+        }
+        System.out.println("");
+        System.out.println("\tProcesses:");
+        for (String process : processList) {
+            System.out.print("\t" + process + ", ");
+        }
+        System.out.println("");
+        System.out.println("\tEntities:");
+        for (String entities : entityList) {
+            System.out.print("\t" + entities + ", ");
+        }
+    }
+
+    public void setStoreDataList(List<String> storeDataList) {
+        this.storeDataList = storeDataList;
+    }
+
+    public List<String> getProcessList() {
+        return processList;
+    }
+
+    public List<String> getStoreDataList() {
+        return storeDataList;
+    }
+
+    public void setProcessList(List<String> processList) {
+        this.processList = processList;
+    }
+}
+
+
